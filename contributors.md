@@ -19,6 +19,7 @@ Add your details below in the exact format shown in the example comment before o
 | Mann Kumar Gupta | mann126 | IIIT Allahabad |
 | NITISH P | NITISH-027 | Panimalar Engineering College |
 | Aaryan | iec-glitch | IIIT Allahabad |
+| Garv Arora | Suddokusnake | IIIT Allahabad |
 | Nandish Sarkar | NanCoder900 | IIIT Allahabad |
 | Adhyayan Ghosh | adhyayanghosh1234-art | IIIT Allahabad |
 | Tejasv | tejasv01 | IIIT Allahabad |
