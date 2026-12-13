@@ -12,6 +12,7 @@ Add your details below in the exact format shown in the example comment before o
 | Madhvesh Gupta | madhveshgupta | Motilal Nehru National Institute of Technology Allahabad |
 | Saloni Lad | saloniilad | Usha Mittal Institute of Technology |n
 | Nitish Gautam | nitishgautam48 | IIIT Vadodara |
+| Adarsh Yadav | novaris08 | IIIT Allahabad |
 | Nikhil Gavel | Headhunte-121 | IIIT Naya Raipur |
 | Aman Kumar | aman13-oss | PW Institute of Innovation |
 <!-- ADD ABOVE THIS -->
