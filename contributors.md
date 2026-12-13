@@ -15,6 +15,7 @@ Add your details below in the exact format shown in the example comment before o
 | Adarsh Yadav | novaris08 | IIIT Allahabad |
 | Nikhil Gavel | Headhunte-121 | IIIT Naya Raipur |
 | Aman Kumar | aman13-oss | PW Institute of Innovation |
+| Vadithya Prashanth | vadithyaprashanth | Motilal Nehru National Institute of Technology |
 | Mann Kumar Gupta | mann126 | IIIT Allahabad |
 | NITISH P | NITISH-027 | Panimalar Engineering College |
 | Aaryan | iec-glitch | IIIT Allahabad |
