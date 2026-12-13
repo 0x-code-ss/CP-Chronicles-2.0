@@ -19,6 +19,6 @@ Add your details below in the exact format shown in the example comment before o
 | Mann Kumar Gupta | mann126 | IIIT Allahabad |
 | NITISH P | NITISH-027 | Panimalar Engineering College |
 | Aaryan | iec-glitch | IIIT Allahabad |
-|Anand Gaikwad|dacron18-dev | IIIT vadodara |
+| Anand Gaikwad | dacron18-dev | IIIT vadodara |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
