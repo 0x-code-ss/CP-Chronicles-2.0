@@ -4,6 +4,7 @@ Add your details below in the exact format shown in the example comment before o
 
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |
+| Aditya | NotAditya01 | G H Raisoni International Skill Tech University, Pune |
 | Saurav Kumar Singh | sauravkrsingh19 | KIIT |
 | Pravin G | PRAVIN-952006 | SSN College of Engineering, Chennai |
 | Madhvesh Gupta | madhveshgupta | Motilal Nehru National Institute of Technology Allahabad |
