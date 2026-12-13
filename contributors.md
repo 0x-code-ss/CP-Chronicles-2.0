@@ -16,5 +16,7 @@ Add your details below in the exact format shown in the example comment before o
 | Nikhil Gavel | Headhunte-121 | IIIT Naya Raipur |
 | Aman Kumar | aman13-oss | PW Institute of Innovation |
 | Mann Kumar Gupta | mann126 | IIIT Allahabad |
+| NITISH P | NITISH-027 | Panimalar Engineering College |
+| Aaryan | iec-glitch | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
