@@ -4,12 +4,13 @@ Add your details below in the exact format shown in the example comment before o
 
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |
+| Aditri Singh | Aditri-web | NIT Agartala |
 | Abhishek Tripathi | Astinel-prime| IIITA |
 | Aditya | NotAditya01 | G H Raisoni International Skill Tech University, Pune |
 | Saurav Kumar Singh | sauravkrsingh19 | KIIT |
 | Pravin G | PRAVIN-952006 | SSN College of Engineering, Chennai |
 | Madhvesh Gupta | madhveshgupta | Motilal Nehru National Institute of Technology Allahabad |
-| Saloni Lad | saloniilad | Usha Mittal Institute of Technology |
+| Saloni Lad | saloniilad | Usha Mittal Institute of Technology |n
 | Nitish Gautam | nitishgautam48 | IIIT Vadodara |
 | Nikhil Gavel | Headhunte-121 | IIIT Naya Raipur |
 | Aman Kumar | aman13-oss | PW Institute of Innovation |
