@@ -33,6 +33,7 @@ Add your details below in the exact format shown in the example comment before o
 | Nandish Sarkar | NanCoder900 | IIIT Allahabad |
 | Adhyayan Ghosh | adhyayanghosh1234-art | IIIT Allahabad |
 | Tejasv | tejasv01 | IIIT Allahabad |
+| Daksh | IntellectDaksh | ATLAS SkillTech University |
 | Aman Sharma | amansharma264 | Sir M Visvesvaraya Institute Of Technolgy, Banglore |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
