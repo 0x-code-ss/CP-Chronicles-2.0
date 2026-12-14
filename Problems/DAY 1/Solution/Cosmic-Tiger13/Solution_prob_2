@@ -1,0 +1,37 @@
+//Time Complexity: O(N)
+//Space Complexity : O(1)
+
+/*
+On an n x n grid, Manhattan distances can reach at most 2n - 2, giving up to 2n - 1 distinct values from 0 to 2n - 2 
+(bounded by pair count for very small n). Placing (1, 1) and (1, 2) gives distance 1 and opposite coordinate parities, 
+while diagonal points (i, i) for i >= 3 generate consecutive pairs of larger distances (2i - 3) and (2i - 2) up to 2n - 2. 
+Distance 0 comes from any point with itself, and for n >= 4, the distance between (3, 3) and (4, 4) supplies 2.
+Together, these points cover all possible distances cleanly and hit the maximum set size.
+
+*/
+
+import java.util.Scanner;
+ 
+public class Main 
+{
+    public static void main(String[] args) 
+    {
+        Scanner sc = new Scanner(System.in);
+            int test = sc.nextInt();
+    
+            while (test-- > 0)
+              {
+                int n = sc.nextInt();
+              
+                System.out.println("1 1");
+                System.out.println("1 2");
+  
+                for (int i =3; i<= n;i++) 
+                {
+                    System.out.println(i + " " + i);
+                }
+            }
+        
+       
+    }
+}
