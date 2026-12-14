@@ -26,5 +26,6 @@ Add your details below in the exact format shown in the example comment before o
 | Nandish Sarkar | NanCoder900 | IIIT Allahabad |
 | Adhyayan Ghosh | adhyayanghosh1234-art | IIIT Allahabad |
 | Tejasv | tejasv01 | IIIT Allahabad |
+| Shivang | Shvng07| IIIT Allahabad|
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
