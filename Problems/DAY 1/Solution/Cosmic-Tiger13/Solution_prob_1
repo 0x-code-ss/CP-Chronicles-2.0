@@ -1,0 +1,104 @@
+import java.util.Scanner;
+
+public class Main
+{
+    public static void main(String args[])
+    {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+
+        int a[]=new int[n];
+        int b[]=new int[n];
+
+        //Input basics
+
+        for(int i=0;i<n;i++)
+        {
+            a[i]=sc.nextInt();
+        }
+        for(int i=0;i<n;i++)
+        {
+            b[i]=sc.nextInt();
+        }
+
+        //By general observtion it is seen that n elements have n! arrangements
+        // but 2! =2  so n=2 will not works as ar1 and ar2 will be 2 unique possibilities and 3rd not possible
+
+        if(n<=2)
+        {
+            System.out.println("IMPOSSIBLE");
+            return;
+        }
+
+        int c[]=new int[n];
+        boolean used[]=new boolean[n+1];
+        int nextfree=1;
+
+        // normal greedy approach 
+
+        for(int i=0;i<n;i++)
+        {
+            while(nextfree<=n  && used[nextfree])
+            {
+                nextfree++;
+            }
+
+            int chosen=-1;
+            int cand=nextfree;
+            // If only a conflicting value remains (typically at the end), swap with a valid earlier index k
+            while(cand<=n)
+            {
+                if(!used[cand] && cand!=a[i] && cand!=b[i])
+                {
+                    chosen=cand;
+                    break;
+                }
+                cand++;
+            }
+
+          //  The logic  of  using Random class is fine but it will give TLE as the Complexity goes O(n^2)
+
+            if(chosen!=-1)
+            {
+                c[i]=chosen;
+                used[chosen]=true;
+            }
+            else
+            {
+                int rem=-1;
+                for(int v=1;v<=n;v++)
+                {
+                    if(!used[v])
+                    {
+                        rem=v;
+                        break;
+                    }
+                }
+
+                for(int k=0;k<i;k++)
+                {
+                    if(rem!=a[k]&&rem!=b[k] && c[k]!=a[i] && c[k]!=b[i])
+                    {
+                        c[i]=c[k];
+                        c[k]=rem;
+                        used[rem]=true;
+                        break;
+                    }
+                }
+            }
+        }
+
+        //direct printing  statement cannot be used here as CSES is time centric and it may take extra 2*10^5 with scanner
+
+        StringBuilder sb=new StringBuilder();
+        for(int i=0;i<n;i++)
+        {
+            sb.append(c[i]).append(" ");
+        }
+        System.out.println(sb.toString().trim());
+    }
+}
+
+/*Code can be made better by using BufferReader input stream rather than doing it via Scanner
+
+ */
