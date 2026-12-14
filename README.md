@@ -1,7 +1,7 @@
 # CP-Chronicles-2.0
 
 
-**CP Chronicles** is a structured daily practice repository for competitive programming, built on consistency, discipline, and long-term mastery. This 30-day roadmap runs from **13 December 2026 to 11 January 2027**, with **3 problems a day**.
+**CP Chronicles** is a structured daily practice repository for competitive programming, built on consistency, discipline, and long-term mastery. This 30-day roadmap runs from **14 December 2026 to 12 January 2027**, with **3 problems a day**.
 
 *(Note: 4 to 6 cooldown days will be added in between the plan days with no new lessons. Use them to finish earlier work and catch up. Each cooldown day moves the days after it back by one, so the last module can fall as late as **17 January 2027**.)*
 
