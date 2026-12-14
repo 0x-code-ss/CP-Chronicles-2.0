@@ -19,6 +19,7 @@ Add your details below in the exact format shown in the example comment before o
 | Mann Kumar Gupta | mann126 | IIIT Allahabad |
 | NITISH P | NITISH-027 | Panimalar Engineering College |
 | Aaryan | iec-glitch | IIIT Allahabad |
+| Siddhant Roy | Sid-LD | Motilal Nehru National Institute of Technology Allahabad |
 
 | Rajeev Kumawat | rajeev-k47 | IIT Roorkee |
 | Ankit | icyfire8 | IIIT Allahabad |
@@ -32,4 +33,4 @@ Add your details below in the exact format shown in the example comment before o
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
 
-| Aman Sharma | amansharma264 | Sir M Visvesvaraya Institute of Technology, Bangalore 
+| Aman Sharma | amansharma264 | Sir M Visvesvaraya Institute of Technology, Bangalore |
