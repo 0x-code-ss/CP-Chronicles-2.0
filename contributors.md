@@ -52,6 +52,7 @@ Add your details below in the exact format shown in the example comment before o
 | Praveen Lohar | iec2026041-dot | IIIT Allahabad |  
 | Himanshi Yadav | yhimanshi | IIIT Allahabad |
 | Srujan Arya | SrujanAryaKatari | IIIT Allahabad |
+| Yuvraj | YuvrajGotra | Chitkara University |
 | Lalit Kumar Singh | lalit71718-bit | BMS College of Engineering & Management, Bengaluru |
 | Atharv Sinha | atharv-sinha | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
