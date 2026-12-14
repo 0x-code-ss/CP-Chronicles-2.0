@@ -51,6 +51,7 @@ Add your details below in the exact format shown in the example comment before o
 | Vivek Sharma | vynx02007 | IIIT Allahabad|
 | Praveen Lohar | iec2026041-dot | IIIT Allahabad |  
 | Himanshi Yadav | yhimanshi | IIIT Allahabad |
+| Srujan Arya | SrujanAryaKatari | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
