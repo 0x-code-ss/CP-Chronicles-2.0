@@ -19,7 +19,7 @@ Add your details below in the exact format shown in the example comment before o
 | Mann Kumar Gupta | mann126 | IIIT Allahabad |
 | NITISH P | NITISH-027 | Panimalar Engineering College |
 | Aaryan | iec-glitch | IIIT Allahabad |
-
+| Anand Gaikwad | dacron18-dev | IIIT vadodara |
 | Nikhil Majhi | nikhil-majhi | Motilal Nehru National Institute of Technology, Allahabad |
 | Siddhant Roy | Sid-LD | Motilal Nehru National Institute of Technology Allahabad |
 | Rajeev Kumawat | rajeev-k47 | IIT Roorkee |
