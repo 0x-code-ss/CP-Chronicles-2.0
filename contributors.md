@@ -20,7 +20,6 @@ Add your details below in the exact format shown in the example comment before o
 | Mann Kumar Gupta | mann126 | IIIT Allahabad |
 | NITISH P | NITISH-027 | Panimalar Engineering College |
 | Aaryan | iec-glitch | IIIT Allahabad |
-
 | Siddharth Jain | sidDharth26o8 | IIIT Allahabad |
 | Manish Kumar Acharya | manishoutr | Odisha University of Technology and Research (OUTR) |
 | Anand Gaikwad | dacron18-dev | IIIT vadodara |
