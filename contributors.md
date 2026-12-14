@@ -37,6 +37,7 @@ Add your details below in the exact format shown in the example comment before o
 | Daksh | IntellectDaksh | ATLAS SkillTech University |
 | Aman Sharma | amansharma264 | Sir M Visvesvaraya Institute Of Technolgy, Banglore |
 | Prashant S. Bisht | prashant2007-wq | Rishihood University |
+| Lakshmi Pranay Tej Ravulakol | Pranay207 | KG REDDY COLLEGE OF ENGINEERING AND TECHNOLOGY |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
