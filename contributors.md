@@ -37,6 +37,7 @@ Add your details below in the exact format shown in the example comment before o
 | Daksh | IntellectDaksh | ATLAS SkillTech University |
 | Aman Sharma | amansharma264 | Sir M Visvesvaraya Institute Of Technolgy, Banglore |
 | Prashant S. Bisht | prashant2007-wq | Rishihood University |
+| Jaynil Baman | bamanjaynil | MNNIT Allahabad |
 | Anshul Bhargava | anshulbhargava2608-maker | IIIT Allahabad |
 | Shobhit Aditya | shobhitaditya1-hash | IIIT Allahabad |
 | Devansh Bansal | devansh-bansal23 | NIT AGARTALA |
