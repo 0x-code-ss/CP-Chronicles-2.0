@@ -38,6 +38,11 @@ Add your details below in the exact format shown in the example comment before o
 | Aman Sharma | amansharma264 | Sir M Visvesvaraya Institute Of Technolgy, Banglore |
 | Prashant S. Bisht | prashant2007-wq | Rishihood University |
 | Rohan | Cosmic-Tiger13 | IIIT Allahabad |
+| Shashwat Kushwaha | SHASHWAT2208 | MNNITA |
+| Tejinderpal Singh | Tejinder105 | IIIT Vadodara |
+| Atharv Bhatia | atharvb-code | IIIT Allahabad |
+| Vivek Sharma | vynx02007 | IIIT Allahabad|
+| Praveen Lohar | iec2026041-dot | IIIT Allahabad |  
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
