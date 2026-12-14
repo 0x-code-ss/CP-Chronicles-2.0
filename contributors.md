@@ -56,6 +56,7 @@ Add your details below in the exact format shown in the example comment before o
 | Lalit Kumar Singh | lalit71718-bit | BMS College of Engineering & Management, Bengaluru |
 | Atharv Sinha | atharv-sinha | IIIT Allahabad |
 | Sanjai Gopal | Sanjai-Gopal | Sri Krishna College of Engineering and Technology |
+| Kushagra Raghuvanshi | Taskmaster-afk | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 | Lakshita Kumari | kumarilakshita | KIIT University |
