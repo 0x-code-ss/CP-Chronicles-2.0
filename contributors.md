@@ -1,4 +1,4 @@
-# Contributors
+﻿# Contributors
 
 Add your details below in the exact format shown in the example comment before opening your first Pull Request.
 
@@ -55,6 +55,7 @@ Add your details below in the exact format shown in the example comment before o
 | Yuvraj | YuvrajGotra | Chitkara University |
 | Lalit Kumar Singh | lalit71718-bit | BMS College of Engineering & Management, Bengaluru |
 | Atharv Sinha | atharv-sinha | IIIT Allahabad |
+| Sanjai Gopal | Sanjai-Gopal | Sri Krishna College of Engineering and Technology |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 | Lakshita Kumari | kumarilakshita | KIIT University |
