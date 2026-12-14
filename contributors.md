@@ -52,7 +52,7 @@ Add your details below in the exact format shown in the example comment before o
 | Praveen Lohar | iec2026041-dot | IIIT Allahabad |  
 | Himanshi Yadav | yhimanshi | IIIT Allahabad |
 | Srujan Arya | SrujanAryaKatari | IIIT Allahabad |
-| Lalit Kumar Singh | lalit71718-bit | Bms collage of Engineering & Management, Bengaluru |
+| Lalit Kumar Singh | lalit71718-bit | BMS College of Engineering & Management, Bengaluru |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
