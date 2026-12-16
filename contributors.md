@@ -60,6 +60,7 @@ Add your details below in the exact format shown in the example comment before o
 | Kushagra Raghuvanshi | Taskmaster-afk | IIIT Allahabad |
 | Hritika Singh | hritikaaaaa | IIIT Allahabad |
 | Subham Kumar | Subham-531 | Chandigarh University |
+| Shlok Sangwan | shloksangwan | Ajeenkya DY Patil University |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 | Lakshita Kumari | kumarilakshita | KIIT University |
