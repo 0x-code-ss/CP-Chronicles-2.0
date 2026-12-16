@@ -63,6 +63,7 @@ Add your details below in the exact format shown in the example comment before o
 | Subham Kumar | Subham-531 | Chandigarh University |
 | Shlok Sangwan | shloksangwan | Ajeenkya DY Patil University |
 | Jatin | thenix09 | IIIT Allahabad |
+| Aarav Shah | Aarav Shah | IIIT Allahabad | 
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 | Lakshita Kumari | kumarilakshita | KIIT University |
