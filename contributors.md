@@ -59,8 +59,8 @@ Add your details below in the exact format shown in the example comment before o
 | Sanjai Gopal | Sanjai-Gopal | Sri Krishna College of Engineering and Technology |
 | Kushagra Raghuvanshi | Taskmaster-afk | IIIT Allahabad |
 | Hritika Singh | hritikaaaaa | IIIT Allahabad |
-| Subham Kumar | Subham-531 | Chandigarh University |
 | Sujal Shetty | sujalll-07 | Fr. Conceicao Rodrigues College of Engineering |
+| Subham Kumar | Subham-531 | Chandigarh University |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 | Lakshita Kumari | kumarilakshita | KIIT University |
