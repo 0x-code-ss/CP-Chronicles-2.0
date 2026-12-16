@@ -59,6 +59,7 @@ Add your details below in the exact format shown in the example comment before o
 | Sanjai Gopal | Sanjai-Gopal | Sri Krishna College of Engineering and Technology |
 | Kushagra Raghuvanshi | Taskmaster-afk | IIIT Allahabad |
 | Hritika Singh | hritikaaaaa | IIIT Allahabad |
+| Sujal Shetty | sujalll-07 | Fr. Conceicao Rodrigues College of Engineering |
 | Subham Kumar | Subham-531 | Chandigarh University |
 | Shlok Sangwan | shloksangwan | Ajeenkya DY Patil University |
 | Jatin | thenix09 | IIIT Allahabad |
