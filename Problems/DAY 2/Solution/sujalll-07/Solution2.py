@@ -1,111 +1,73 @@
-# Problem: E. khba Loves to Sleep!
+# Problem: E. Martian Luck
 
 # Thought Process:
-# Sort the positions of all friends.
-# Use binary search to find the maximum possible minimum
-# distance (d) between any friend and any teleport.
-# For a given distance d, calculate the number of valid
-# integer positions where teleports can be placed.
-# If at least k valid positions exist, increase d.
-# Otherwise, decrease d.
-# Finally, construct k distinct teleport positions using
-# the maximum feasible distance.
+# The digital root of a positive number in base k depends
+# on its remainder modulo (k - 1).
+# Use prefix sums and a dictionary to count substrings
+# having the required remainder.
+# Handle all-zero substrings separately because only
+# the number zero has a digital root of zero.
 
-# Time Complexity: O(n log n + n log(x + 1) + k) per test case.
-# Space Complexity: O(n + k).
+# Time Complexity: O(n) on average.
+# Space Complexity: O(n).
 
 # Optimizations:
-# Use binary search instead of checking every possible distance.
-# Count valid positions using intervals instead of iterating
-# through all positions from 0 to x.
-# Stop counting once at least k valid positions are found.
+# Use a dictionary instead of an array because k can be 10^9.
+# Avoid constructing actual substring numbers.
+# Avoid nested loops and repeated digit summation.
+# Use buffered input for faster execution.
 
 # Potential Mistakes:
-# Forgetting the intervals before the first friend and
-# after the last friend.
-# Incorrectly counting inclusive interval boundaries.
-# Not handling duplicate friend positions.
-# Not handling the case where the optimal distance is zero.
+# Allocating an array of size k, causing memory errors.
+# Treating digital root 0 and k - 1 as identical.
+# Forgetting to initialize the prefix frequency with {0: 1}.
+# Counting all-zero substrings when b = k - 1.
 
 # Learnings:
-# Binary search can be applied to optimization problems
-# when the feasibility condition is monotonic.
-# Large coordinate ranges can be processed efficiently
-# using intervals instead of individual positions.
+# Digital roots can be calculated using modular arithmetic.
+# Prefix sums and hashing efficiently count substrings.
+# Special cases involving zero require separate handling.
 
 import sys
 
-input = sys.stdin.readline
+data = list(map(int, sys.stdin.buffer.read().split()))
 
+k, b, n = data[:3]
+a = data[3:]
 
-def possible(a, k, x, d):
-    if d == 0:
-        return True
+zero_count = 0
+consecutive_zeros = 0
 
-    count = max(0, a[0] - d + 1)
+# Count all-zero substrings
+for digit in a:
+    if digit == 0:
+        consecutive_zeros += 1
+        zero_count += consecutive_zeros
+    else:
+        consecutive_zeros = 0
 
-    if count >= k:
-        return True
+if b == 0:
+    print(zero_count)
 
-    for i in range(len(a) - 1):
-        left = a[i] + d
-        right = a[i + 1] - d
+else:
+    mod = k - 1
+    target = b % mod
 
-        if left <= right:
-            count += right - left + 1
-
-        if count >= k:
-            return True
-
-    count += max(0, x - a[-1] - d + 1)
-
-    return count >= k
-
-
-def solve():
-    n, k, x = map(int, input().split())
-    a = sorted(set(map(int, input().split())))
-
-    low = 0
-    high = x
+    freq = {0: 1}
+    prefix = 0
     ans = 0
 
-    while low <= high:
-        mid = (low + high) // 2
+    for digit in a:
+        prefix = (prefix + digit) % mod
 
-        if possible(a, k, x, mid):
-            ans = mid
-            low = mid + 1
-        else:
-            high = mid - 1
+        required = (prefix - target) % mod
 
-    if ans == 0:
-        print(*range(k))
-        return
+        ans += freq.get(required, 0)
 
-    result = []
+        freq[prefix] = freq.get(prefix, 0) + 1
 
-    intervals = [(0, a[0] - ans)]
+    # Remove all-zero substrings
+    if b == k - 1:
+        ans -= zero_count
 
-    for i in range(len(a) - 1):
-        intervals.append(
-            (a[i] + ans, a[i + 1] - ans)
-        )
-
-    intervals.append((a[-1] + ans, x))
-
-    for left, right in intervals:
-        while left <= right and len(result) < k:
-            result.append(left)
-            left += 1
-
-        if len(result) == k:
-            break
-
-    print(*result)
-
-
-t = int(input())
-
-for _ in range(t):
-    solve()
+    print(ans)
