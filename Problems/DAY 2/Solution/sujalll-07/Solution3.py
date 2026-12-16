@@ -81,7 +81,6 @@ def solve():
 
     print(ans)
 
-
 t = int(input())
 
 for _ in range(t):
