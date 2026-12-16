@@ -64,6 +64,7 @@ Add your details below in the exact format shown in the example comment before o
 | Shlok Sangwan | shloksangwan | Ajeenkya DY Patil University |
 | Jatin | thenix09 | IIIT Allahabad |
 | Aarav Shah | Aarav Shah | IIIT Allahabad | 
+| Parv Arhatia | parvarh26 | Chandigarh University |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 | Lakshita Kumari | kumarilakshita | KIIT University |
