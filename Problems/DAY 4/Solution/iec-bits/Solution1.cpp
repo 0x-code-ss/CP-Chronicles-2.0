@@ -1,4 +1,12 @@
+/*
+Approach:
+I replace every '_' with '(' or ')' greedily. Then, for every opening bracket, find its
+corresponding closing bracket and add the distance between them
+to the answer.
 
+Time Complexity: O(n) 
+Space Complexity: O(n)
+*/
 #include <bits/stdc++.h>
 using namespace std;
 
