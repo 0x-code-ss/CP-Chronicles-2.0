@@ -2,6 +2,10 @@
 using namespace std;
 #define int long long
 
+// Approach: Fix the first character as '(' and calculate the cost at even positions.
+// Time Complexity: O(n) per test case.
+// Space Complexity: O(n) for storing the input string.
+
 signed main() {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
