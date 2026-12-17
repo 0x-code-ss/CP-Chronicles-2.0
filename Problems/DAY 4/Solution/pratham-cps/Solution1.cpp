@@ -2,7 +2,8 @@
 using namespace std;
 #define int long long
 
-// Approach: Fix the first character as '(' and calculate the cost at even positions.
+// Approach: Choose the missing odd-position brackets greedily to minimize matching distances.
+// Each fixed even-position ')' contributes 1, while '(' contributes 3 to the minimum cost.
 // Time Complexity: O(n) per test case.
 // Space Complexity: O(n) for storing the input string.
 
