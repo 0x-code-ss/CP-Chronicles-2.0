@@ -68,5 +68,7 @@ Add your details below in the exact format shown in the example comment before o
 | Jay katariya | winbycode-git | IIIT Allahabad|
 | Lakshita Kumari | kumarilakshita | KIIT University |
 | Pratibha Khatri | partyybhaa | IIIT Kota |
+| Harsh Mishra | i-HarshMishra | BIT |
+| Vyom Vyas | VyomVyas4765 | KJ Somaiya Institute of Technology |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
