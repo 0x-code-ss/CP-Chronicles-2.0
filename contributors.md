@@ -1,4 +1,4 @@
-# Contributors
+﻿# Contributors
 
 Add your details below in the exact format shown in the example comment before opening your first Pull Request.
 
@@ -50,8 +50,22 @@ Add your details below in the exact format shown in the example comment before o
 | Atharv Bhatia | atharvb-code | IIIT Allahabad |
 | Vivek Sharma | vynx02007 | IIIT Allahabad|
 | Praveen Lohar | iec2026041-dot | IIIT Allahabad |  
+| Lakshmi Pranay Tej Ravulakol | Pranay207 | KG REDDY COLLEGE OF ENGINEERING AND TECHNOLOGY |
 | Himanshi Yadav | yhimanshi | IIIT Allahabad |
 | Srujan Arya | SrujanAryaKatari | IIIT Allahabad |
+| Yuvraj | YuvrajGotra | Chitkara University |
+| Lalit Kumar Singh | lalit71718-bit | BMS College of Engineering & Management, Bengaluru |
+| Atharv Sinha | atharv-sinha | IIIT Allahabad |
+| Sanjai Gopal | Sanjai-Gopal | Sri Krishna College of Engineering and Technology |
+| Kushagra Raghuvanshi | Taskmaster-afk | IIIT Allahabad |
+| Hritika Singh | hritikaaaaa | IIIT Allahabad |
+| Sujal Shetty | sujalll-07 | Fr. Conceicao Rodrigues College of Engineering |
+| Subham Kumar | Subham-531 | Chandigarh University |
+| Shlok Sangwan | shloksangwan | Ajeenkya DY Patil University |
+| Jatin | thenix09 | IIIT Allahabad |
+| Aarav Shah | Aarav Shah | IIIT Allahabad | 
+| Parv Arhatia | parvarh26 | Chandigarh University |
+| Jay katariya | winbycode-git | IIIT Allahabad|
+| Lakshita Kumari | kumarilakshita | KIIT University |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
-

@@ -1,1 +1,1 @@
-[problemlink][https://codeforces.com/problemset/problem/492/B]
+[PROBLEM LINK](https://codeforces.com/problemset/problem/492/B)
