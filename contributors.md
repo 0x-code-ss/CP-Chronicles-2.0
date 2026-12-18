@@ -1,4 +1,4 @@
-﻿# Contributors
+# Contributors
 
 Add your details below in the exact format shown in the example comment before opening your first Pull Request.
 
@@ -72,5 +72,6 @@ Add your details below in the exact format shown in the example comment before o
 | Vyom Vyas | VyomVyas4765 | KJ Somaiya Institute of Technology |
 | Yash Agarwal | YashAG17 | LNM Institute of Information Technology |
 | Mohit Lamba | Mohitt17 | IIIT Allahabad |
+| Pottabathini Vithesh | PVithesh | Kommuri Pratap Reddy Institute of Technology |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
