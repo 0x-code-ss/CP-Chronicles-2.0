@@ -73,5 +73,7 @@ Add your details below in the exact format shown in the example comment before o
 | Yash Agarwal | YashAG17 | LNM Institute of Information Technology |
 | Mohit Lamba | Mohitt17 | IIIT Allahabad |
 | Pratham Jotangiya | pratham-cps | IIIT Allahabad |
+| Vishvendra singh | vishvendrasingh-maker | IIIT Allahabad |
+| Yug Patni | yugpatni2612-bit | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
