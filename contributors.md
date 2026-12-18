@@ -72,5 +72,6 @@ Add your details below in the exact format shown in the example comment before o
 | Vyom Vyas | VyomVyas4765 | KJ Somaiya Institute of Technology |
 | Yash Agarwal | YashAG17 | LNM Institute of Information Technology |
 | Mohit Lamba | Mohitt17 | IIIT Allahabad |
+| Pratham Jotangiya | pratham-cps | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
