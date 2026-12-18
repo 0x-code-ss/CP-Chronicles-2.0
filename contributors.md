@@ -1,4 +1,4 @@
-﻿# Contributors
+# Contributors
 
 Add your details below in the exact format shown in the example comment before opening your first Pull Request.
 
@@ -72,6 +72,7 @@ Add your details below in the exact format shown in the example comment before o
 | Vyom Vyas | VyomVyas4765 | KJ Somaiya Institute of Technology |
 | Yash Agarwal | YashAG17 | LNM Institute of Information Technology |
 | Mohit Lamba | Mohitt17 | IIIT Allahabad |
+| Pottabathini Vithesh | PVithesh | Kommuri Pratap Reddy Institute of Technology |
 | Pratham Jotangiya | pratham-cps | IIIT Allahabad |
 | Vishvendra singh | vishvendrasingh-maker | IIIT Allahabad |
 | Yug Patni | yugpatni2612-bit | IIIT Allahabad |
